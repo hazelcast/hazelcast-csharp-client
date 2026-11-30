@@ -9,6 +9,7 @@
       this file is in ~/src and the solution is one level up
     -->
     <SolutionDirectory>$(MSBuildThisFileDirectory)/..</SolutionDirectory>
+    <GenerateSBOM>true</GenerateSBOM>
   </PropertyGroup>
 
   <!-- import our targets (once) -->

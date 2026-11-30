@@ -57,5 +57,6 @@
     </PackageReference>
     <PackageReference Include="System.Linq.Async.Queryable" Version="7.0.0">
     </PackageReference>
+    <PackageReference Include="Microsoft.Sbom.Targets" Version="4.1.13" PrivateAssets="All" />
   </ItemGroup>
 </Project>

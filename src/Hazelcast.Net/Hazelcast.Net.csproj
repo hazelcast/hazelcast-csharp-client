@@ -78,6 +78,7 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
+    <PackageReference Include="Microsoft.Sbom.Targets" Version="4.1.13" PrivateAssets="All" />
     <!-- triggers a large number of warnings - TODO: enable when we are ready to fix -->
     <!--
     <PackageReference Include="ZpqrtBnk.ILoggerAnalyzer" Version="1.0.1">
